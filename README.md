@@ -10,6 +10,13 @@ Vivo en Buenos Aires, Argentina, y trabajo 100 % remoto. Tengo más de 10 años 
 - **Apps en tiempo real**: un juego multijugador con Node.js, TypeScript, Socket.IO y PostgreSQL.
 - **IA aplicada al desarrollo**: trabajo a diario con Claude Code y Codex, con agentes especializados que revisan seguridad, contratos de API, migraciones y rendimiento, skills que estandarizan las entregas y hooks que frenan acciones riesgosas.
 
+## Proyectos destacados
+
+| Proyecto | Qué muestra |
+|---|---|
+| [app-web-sistema-de-reservas](https://github.com/rigobertomeneses/app-web-sistema-de-reservas) | Sistema de reservas multi-negocio de punta a punta: API en Laravel 12, panel en React 19 y app en Expo, con aislamiento por negocio, 132 tests y documentación de arquitectura, flujos y decisiones. |
+| [claude-code-workflow](https://github.com/rigobertomeneses/claude-code-workflow) | Cómo trabajo con IA: skills para planificar y documentar, agentes revisores de solo lectura, un hook que frena acciones riesgosas y reglas por carpeta. |
+
 ## Stack
 
 | Área | Tecnologías |
