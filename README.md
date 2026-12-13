@@ -38,4 +38,4 @@ La mayor parte de mi código es de clientes y productos privados, por eso aquí 
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/rigoberto-meneses/) · [rigomen.com](https://www.rigomen.com)
+[LinkedIn](https://www.linkedin.com/in/rigoberto-meneses/)
