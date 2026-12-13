@@ -1,4 +1,4 @@
-# Hola, soy Rigoberto Meneses 👋
+# Hola, soy Rigoberto Meneses
 
 **Desarrollador Full Stack Senior · Laravel, React y React Native · Apps Android e iOS · SaaS · Desarrollo asistido por IA**
 
