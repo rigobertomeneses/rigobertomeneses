@@ -52,6 +52,17 @@ Desarrollador Full Stack Senior con más de diez años de experiencia en el dise
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/rigobertomeneses/app-web-tienda-con-pagos"><img src="assets/tintero.png" alt="Ficha de producto de la tienda Tintero Norte" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rigobertomeneses/app-web-tienda-con-pagos">Tienda en línea con pagos</a></h3>
+      <p>Tienda con compra sin registro, checkout de Stripe en modo de prueba, panel de administración con reembolsos y un enlace privado para seguir cada pedido. El stock se reserva al pagar y los avisos de pago repetidos o desordenados se aplican una sola vez.</p>
+      <p>Sin sobreventa bajo concurrencia: <b>50 compradores por 5 unidades, 5 ventas en cada una de 10 corridas</b>. 193 pruebas automatizadas.</p>
+      <p><code>NestJS</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Stripe</code> <code>TypeScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/rigobertomeneses/claude-code-workflow"><img src="assets/workflow.png" alt="Estructura del flujo de trabajo con Claude Code" width="100%"></a>
     </td>
     <td width="50%" valign="top">
