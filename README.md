@@ -41,6 +41,17 @@ Desarrollador Full Stack Senior con más de diez años de experiencia en el dise
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/rigobertomeneses/app-web-seguimiento-de-entregas"><img src="assets/faro.png" alt="Panel de despacho con el mapa en vivo" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rigobertomeneses/app-web-seguimiento-de-entregas">Seguimiento de entregas en vivo</a></h3>
+      <p>Panel de despacho con mapa en tiempo real, aplicación móvil para el repartidor y un enlace público para que el destinatario siga su pedido. Las posiciones se conservan aunque el teléfono pierda la señal y se reenvían sin duplicarse.</p>
+      <p>Socket.IO, colas sobre PostgreSQL y un simulador sobre calles reales; <b>latencia medida: p95 de 116 ms con 50 repartidores</b>.</p>
+      <p><code>Node.js</code> <code>Socket.IO</code> <code>PostgreSQL</code> <code>Next.js</code> <code>Expo</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/rigobertomeneses/claude-code-workflow"><img src="assets/workflow.png" alt="Estructura del flujo de trabajo con Claude Code" width="100%"></a>
     </td>
     <td width="50%" valign="top">
